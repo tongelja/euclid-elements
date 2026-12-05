@@ -558,6 +558,9 @@ fig('fig-b2-4',{C:{x:176,y:34}},pts=>{
   g.addEventListener('change',()=>{const v=g.value;if(!v)return;const el=document.getElementById(v);if(el){el.scrollIntoView();history.replaceState(null,'','#'+v);}g.value='';});
 })();
 if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView();}
+else{/* open on a random postulate, highlighted */
+  const id='post-'+(1+Math.floor(Math.random()*POSTS.length));
+  location.replace('#'+id);document.getElementById(id).scrollIntoView({block:'center'});}
 </script>
 </body>
 </html>
