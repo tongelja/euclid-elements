@@ -489,35 +489,48 @@ const B2DEFS=[
 "And in any parallelogrammic area let any one whatever of the parallelograms about its diameter with the two complements be called a <b>gnomon</b>."
 ];
 const B2=[
-{t:"thm",s:"If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.",
- note:"The distributive law.<span class=\"alg\">a(b + c + d) = ab + ac + ad</span>"},
-{t:"thm",s:"If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",
- note:"<span class=\"alg\">(a + b)a + (a + b)b = (a + b)²</span>"},
-{t:"thm",s:"If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.",
- note:"<span class=\"alg\">(a + b)a = ab + a²</span>"},
+{t:"thm",s:"If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.",fig:1,
+ cap:"Drag D and E along BC, or G to change the height BG, which equals A. The rectangle A by BC is always the sum of the three smaller ones.",
+ note:"The distributive law. Euclid raises BG at right angles to BC [[prop-11|I.11]], cuts it off equal to A [[prop-3|I.3]], and draws parallels through G, D, E and C [[prop-31|I.31]]. The whole rectangle is made of the three smaller ones, and each of them has height equal to A [[prop-34|I.34]].<span class=\"alg\">a(b + c + d) = ab + ac + ad</span>"},
+{t:"thm",s:"If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",fig:2,
+ cap:"Drag C along AB. The rectangle AB by AC (red) and the rectangle AB by CB (blue) always fill the square on AB.",
+ note:"Euclid describes the square ADEB on AB [[prop-46|I.46]] and draws CF through C parallel to its sides [[prop-31|I.31]]. The square is then the two rectangles AF and CE. Each has height AD, which equals AB, so they are the rectangles AB by AC and AB by CB.<span class=\"alg\">(a + b)a + (a + b)b = (a + b)²</span>"},
+{t:"thm",s:"If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.",fig:3,
+ cap:"Drag C along AB. The rectangle AB by CB is always the rectangle AC by CB (yellow) plus the square on CB (blue).",
+ note:"Euclid describes the square CDEB on CB [[prop-46|I.46]] and completes the rectangle AE on the whole line AB, with the same height [[prop-31|I.31]]. AE is the rectangle AB by CB. It splits into AD, the rectangle AC by CB, and the square CE. With AC = a and CB = b:<span class=\"alg\">(a + b)b = ab + b²</span>"},
 {t:"thm",s:"If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.",fig:4,
  cap:"Drag C along AB. The square on AB always splits into the square on AC (red), the square on CB (blue) and two equal rectangles AC by CB (yellow).",
- note:"The square of a sum, proved by cutting up the square on AB with lines drawn parallel to its sides [[prop-31|I.31]], [[prop-34|I.34]], [[prop-43|I.43]].<span class=\"alg\">(a + b)² = a² + b² + 2ab</span>"},
-{t:"thm",s:"If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",
- note:"Behind this is the difference of two squares. Euclid uses it again for [[b2-prop-14|II.14]].<span class=\"alg\">ab + ((a − b)/2)² = ((a + b)/2)²</span>"},
-{t:"thm",s:"If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",
- note:"With half the line a and the added piece b:<span class=\"alg\">(2a + b)b + a² = (a + b)²</span>"},
-{t:"thm",s:"If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.",
- note:"<span class=\"alg\">(a + b)² + a² = 2(a + b)a + b²</span>"},
-{t:"thm",s:"If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.",
- note:"<span class=\"alg\">4(a + b)a + b² = (2a + b)²</span>"},
-{t:"thm",s:"If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.",
- note:"<span class=\"alg\">a² + b² = 2[((a + b)/2)² + ((a − b)/2)²]</span>"},
-{t:"thm",s:"If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",
- note:"With half the line a and the added piece b:<span class=\"alg\">(2a + b)² + b² = 2[a² + (a + b)²]</span>"},
-{t:"prob",s:"To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
- note:"This is the division later called the golden section. Euclid builds it with [[prop-46|I.46]], [[prop-10|I.10]] and [[b2-prop-6|II.6]]. For a line of length a cut at x:<span class=\"alg\">a(a − x) = x², so x = a(√5 − 1)/2 ≈ 0.618a</span>"},
-{t:"thm",s:"In obtuse-angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the perpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.",
- note:"The law of cosines for an obtuse angle, proved from [[b2-prop-4|II.4]] and [[prop-47|I.47]]. With d the length cut off outside by the perpendicular:<span class=\"alg\">c² = a² + b² + 2ad</span>"},
-{t:"thm",s:"In acute-angled triangles the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle by twice the rectangle contained by one of the sides about the acute angle, namely that on which the perpendicular falls, and the straight line cut off within by the perpendicular towards the acute angle.",
- note:"The law of cosines for an acute angle, proved from [[b2-prop-7|II.7]] and [[prop-47|I.47]]. With d the length cut off inside by the perpendicular:<span class=\"alg\">c² = a² + b² − 2ad</span>"},
-{t:"prob",s:"To construct a square equal to a given rectilineal figure.",
- note:"Turn the figure into a rectangle [[prop-45|I.45]], then find the square equal to that rectangle using a semicircle, [[b2-prop-5|II.5]] and [[prop-47|I.47]]. In modern terms, it constructs the square root of an area: a square with side √(ab) for a rectangle a by b."}
+ note:"The square of a sum. Euclid cuts up the square on AB with its diagonal and with lines parallel to its sides [[prop-31|I.31]]. The pieces on the diagonal are squares, by [[prop-5|I.5]], [[prop-6|I.6]] and [[prop-34|I.34]], and the two complements are equal [[prop-43|I.43]].<span class=\"alg\">(a + b)² = a² + b² + 2ab</span>"},
+{t:"thm",s:"If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",fig:5,
+ cap:"Drag D between C and B. The rectangle AD by DB is the red piece plus the yellow AL, and AL always equals the yellow DF. So the rectangle matches the L-shaped gnomon, and the blue square on CD completes the square on CB.",
+ note:"Euclid describes the square CEFB on the half CB [[prop-46|I.46]], draws its diagonal BE, and draws parallels through D and through H, where the line from D crosses the diagonal [[prop-31|I.31]]. The complements are equal [[prop-43|I.43]], and AL equals CM because they stand on the equal halves AC and CB [[prop-36|I.36]]. So AL equals DF, and the rectangle AD by DB equals the gnomon. Adding the square LG on CD completes the square on CB. Behind this is the difference of two squares, and Euclid uses it again for [[b2-prop-14|II.14]].<span class=\"alg\">ab + ((a − b)/2)² = ((a + b)/2)²</span>"},
+{t:"thm",s:"If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",fig:6,
+ cap:"Drag B to change the halves AC and CB, or D to change the added piece BD. As in II.5, the yellow AL always equals the yellow HF. So the rectangle AD by DB matches the gnomon, and the blue square on CB completes the square on CD.",
+ note:"The same construction as [[b2-prop-5|II.5]], with the square CEFD described on CD instead. AL equals CH because AC equals CB [[prop-36|I.36]], and CH equals HF [[prop-43|I.43]]. So AL equals HF, and the rectangle AD by DB equals the gnomon. Adding the square LG on CB completes the square on CD. With half the line a and the added piece b:<span class=\"alg\">(2a + b)b + a² = (a + b)²</span>"},
+{t:"thm",s:"If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.",fig:7,
+ cap:"Drag C along AB. The red rectangle AK and the blue rectangle CE are each AB by CB. They overlap in the square on CB, so together they count it twice. The yellow square on AC fills the rest.",
+ note:"Euclid uses the same figure as [[b2-prop-4|II.4]]: the square on AB with its diagonal and lines parallel to its sides. The complements AG and GE are equal [[prop-43|I.43]], so AK and CE, each the rectangle AB by CB, together make the gnomon plus the square CK. Adding the square HF on AC gives the square on AB together with the square on CB. With AC = a and CB = b:<span class=\"alg\">(a + b)² + b² = 2(a + b)b + a²</span>"},
+{t:"thm",s:"If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.",fig:8,
+ cap:"Drag C along AB. BD is always equal to BC. The square on AD holds four rectangles AB by BC (yellow) around a square equal to the one on AC (red).",
+ note:"Euclid produces AB to D so that BD equals BC, describes the square on AD, and cuts it up with the diagonal and parallels. Using [[prop-36|I.36]] and [[prop-43|I.43]], he shows that four rectangles AB by BC make a gnomon, and that the square on AC fills the rest. The figure shows the same fact arranged as a pinwheel. With AC = a and CB = b:<span class=\"alg\">4(a + b)b + a² = (a + 2b)²</span>"},
+{t:"thm",s:"If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.",fig:9,
+ cap:"Drag D between C and B. DF always equals DB, so AF² = AD² + DB². Measured the other way, AF² = AE² + EF² = 2AC² + 2CD².",
+ note:"Euclid works with right triangles here instead of rectangles. He raises CE at right angles to AB, equal to AC [[prop-11|I.11]], [[prop-3|I.3]], and joins EA and EB. Each half is an isosceles right triangle, so the angles at A, B and E are half right angles [[prop-5|I.5]], [[prop-32|I.32]]. He then draws DF and FG parallel to CE and AB [[prop-31|I.31]], which makes DF equal to DB and GF equal to CD [[prop-6|I.6]], [[prop-34|I.34]]. Applying [[prop-47|I.47]] to AF in two ways gives the result.<span class=\"alg\">a² + b² = 2[((a + b)/2)² + ((a − b)/2)²]</span>"},
+{t:"thm",s:"If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",fig:10,
+ cap:"Drag D along the line past B. DG always equals DB, so AG² = AD² + DB². Measured through E, AG² = AE² + EG² = 2AC² + 2CD².",
+ note:"The same method as [[b2-prop-9|II.9]], with D beyond B. CE is raised at right angles and equal to AC, and EB is produced to meet the perpendicular through D at G. The half right angles make DG equal to DB [[prop-6|I.6]], and [[prop-47|I.47]] applied to AG in two ways gives the result. With half the line a and the added piece b:<span class=\"alg\">(2a + b)² + b² = 2[a² + (a + b)²]</span>"},
+{t:"prob",s:"To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",fig:11,
+ cap:"Drag B to resize the line. The red square on AH always equals the red rectangle AB by HB, and AH stays at about 0.618 of AB.",
+ note:"This is the division later called the golden section. Euclid describes the square ABDC [[prop-46|I.46]], bisects AC at E [[prop-10|I.10]], joins BE, and produces CA to F so that EF equals EB. The square on AF marks H on AB. By [[b2-prop-6|II.6]], the rectangle CF by FA together with the square on AE equals the square on EF, which is the square on EB. By [[prop-47|I.47]] that equals the squares on BA and AE. Take away the square on AE, then the shared rectangle AK, and the square on AH is left equal to the rectangle AB by BH. For a line of length a cut at x:<span class=\"alg\">a(a − x) = x², so x = a(√5 − 1)/2 ≈ 0.618a</span>"},
+{t:"thm",s:"In obtuse-angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the perpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.",fig:12,
+ cap:"Drag A or B. The angle at A stays obtuse, and the perpendicular from B lands at D, outside the triangle. BC² always exceeds BA² + AC² by exactly 2·CA·AD.",
+ note:"The law of cosines for an obtuse angle. The perpendicular BD falls on CA produced [[prop-12|I.12]], so CD is cut at A, and [[b2-prop-4|II.4]] gives the square on CD as CA² + AD² + 2·CA·AD. Add the square on DB to both sides and use [[prop-47|I.47]] twice: CD² + DB² is BC², and AD² + DB² is BA².<span class=\"alg\">BC² = BA² + AC² + 2·CA·AD</span>"},
+{t:"thm",s:"In acute-angled triangles the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle by twice the rectangle contained by one of the sides about the acute angle, namely that on which the perpendicular falls, and the straight line cut off within by the perpendicular towards the acute angle.",fig:13,
+ cap:"Drag A. The angle at B stays acute. AC² always falls short of AB² + BC² by exactly 2·CB·BD.",
+ note:"The law of cosines for an acute angle. The perpendicular AD cuts BC at D [[prop-12|I.12]], and [[b2-prop-7|II.7]] gives CB² + BD² = 2·CB·BD + DC². Add the square on DA to both sides and use [[prop-47|I.47]] twice: BD² + DA² is AB², and DC² + DA² is AC².<span class=\"alg\">AC² = AB² + BC² − 2·CB·BD</span>"},
+{t:"prob",s:"To construct a square equal to a given rectilineal figure.",fig:14,
+ cap:"Drag E to change the rectangle's width, or D to change its height. The red square on EH always equals the red rectangle BCDE.",
+ note:"Euclid first turns the figure into a rectangle BCDE [[prop-45|I.45]]. He produces BE to F so that EF equals ED, bisects BF at G [[prop-10|I.10]], describes the semicircle on BF, and produces DE to meet it at H. By [[b2-prop-5|II.5]], the rectangle BE by EF together with the square on GE equals the square on GF, which equals the square on GH. By [[prop-47|I.47]] that is the squares on GE and EH. Take away the square on GE, and the rectangle BE by ED equals the square on EH. In modern terms, the construction finds a square root: a square with side √(ab) for a rectangle a by b."}
 ];
 (function(){
   const pre='b2',R='II';
@@ -543,9 +556,164 @@ fig('fig-b2-4',{C:{x:176,y:34}},pts=>{
   const u=v=>v/24, ro=document.getElementById('ro-b2-4');
   if(ro) setRO(ro,`AC = ${f1(u(a))}   CB = ${f1(u(b))}   AC² = ${f1(u(a)**2)}   CB² = ${f1(u(b)**2)}   2·AC·CB = ${f1(2*u(a)*u(b))}   sum = ${f1(u(S)**2)} = AB²`);
   return rect(x0,y0,a,a,'sqr')+rect(cx,ya,b,b,'sqb')+rect(cx,y0,b,a,'sqy')+rect(x0,ya,a,b,'sqy')
-   +poly([A,B,E,D],'sqn')+L(D,B,'aux')
+   +poly([A,B,E,D],'sqn')+L(A,E,'aux')
    +(a>40?mid(x0+a/2,y0+a/2,'a²'):'')+(b>40?mid(cx+b/2,ya+b/2,'b²'):'')+(a>24&&b>40?mid(cx+b/2,y0+a/2,'ab')+mid(x0+a/2,ya+b/2,'ab'):'')
    +T(A,'A',-18,-2)+T(B,'B',6,-2)+T(Cc,'C',-5,-10)+T(D,'D',-18,14)+T(E,'E',6,14);
+});
+/* Book II figure helpers: lengths in the readouts are in units of 24px */
+const box=(x,y,w,h,c)=>`<rect class="${c}" x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}"/>`;
+const mid2=(x,y,t)=>`<text class="lab" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle">${t}</text>`;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const u24=v=>v/24;
+const ro2=(n,t)=>{const el=document.getElementById('ro-b2-'+n);if(el)setRO(el,t);};
+const pin=(p,x,y)=>{p.x=x;p.y=y;return p;};
+/* II.1 */
+fig('fig-b2-1',{G:{x:40,y:120},D:{x:140,y:250},E:{x:250,y:250}},pts=>{
+  const x0=40,x1=360,y0=250,h=clamp(y0-pts.G.y,36,200),yt=y0-h;
+  const d=clamp(pts.D.x,x0+24,x1-48),e=clamp(pts.E.x,d+24,x1-24);
+  pin(pts.G,x0,yt);pin(pts.D,d,y0);pin(pts.E,e,y0);
+  const A=u24(h),bd=u24(d-x0),de=u24(e-d),ec=u24(x1-e);
+  ro2(1,`A = ${f1(A)}   BD = ${f1(bd)}   DE = ${f1(de)}   EC = ${f1(ec)}   A·BD + A·DE + A·EC = ${f1(A*bd)} + ${f1(A*de)} + ${f1(A*ec)} = ${f1(A*(bd+de+ec))}   A·BC = ${f1(A*u24(x1-x0))}`);
+  const ym=yt+h/2;
+  return box(x0,yt,d-x0,h,'sqr')+box(d,yt,e-d,h,'sqy')+box(e,yt,x1-e,h,'sqb')+box(x0,yt,x1-x0,h,'sqn')
+   +`<line class="ln" x1="16" y1="${y0}" x2="16" y2="${yt}"/>`+`<text class="lab" x="21" y="${ym+5}">A</text>`
+   +(d-x0>60&&h>40?mid2((x0+d)/2,ym,'A·BD'):'')+(e-d>60&&h>40?mid2((d+e)/2,ym,'A·DE'):'')+(x1-e>60&&h>40?mid2((e+x1)/2,ym,'A·EC'):'')
+   +T({x:x0,y:y0},'B',-6,22)+T(pts.D,'D',-6,22)+T(pts.E,'E',-6,22)+T({x:x1,y:y0},'C',-6,22)
+   +T(pts.G,'G',-6,-10)+T({x:d,y:yt},'K',-6,-10)+T({x:e,y:yt},'L',-6,-10)+T({x:x1,y:yt},'H',-6,-10);
+});
+/* II.2 */
+fig('fig-b2-2',{C:{x:180,y:34}},pts=>{
+  const x0=80,y0=34,S=240,cx=clamp(pts.C.x,x0+24,x0+S-24); pin(pts.C,cx,y0);
+  const a=cx-x0,b=S-a,ab=u24(S);
+  ro2(2,`AC = ${f1(u24(a))}   CB = ${f1(u24(b))}   AB·AC = ${f1(ab*u24(a))}   AB·CB = ${f1(ab*u24(b))}   sum = ${f1(ab*ab)} = AB²`);
+  return box(x0,y0,a,S,'sqr')+box(cx,y0,b,S,'sqb')+box(x0,y0,S,S,'sqn')
+   +(a>60?mid2(x0+a/2,y0+S/2,'AB·AC'):'')+(b>60?mid2(cx+b/2,y0+S/2,'AB·CB'):'')
+   +T({x:x0,y:y0},'A',-18,-2)+T({x:x0+S,y:y0},'B',6,-2)+T(pts.C,'C',-5,-10)
+   +T({x:x0,y:y0+S},'D',-18,14)+T({x:cx,y:y0+S},'F',-5,20)+T({x:x0+S,y:y0+S},'E',6,14);
+});
+/* II.3 */
+fig('fig-b2-3',{C:{x:230,y:50}},pts=>{
+  const x0=50,y0=50,S=300,cx=clamp(pts.C.x,x0+100,x0+S-30); pin(pts.C,cx,y0);
+  const a=cx-x0,b=x0+S-cx,ua=u24(a),ub=u24(b);
+  ro2(3,`AC = ${f1(ua)}   CB = ${f1(ub)}   AB·CB = ${f1((ua+ub)*ub)}   AC·CB + CB² = ${f1(ua*ub)} + ${f1(ub*ub)} = ${f1(ua*ub+ub*ub)}`);
+  return box(x0,y0,a,b,'sqy')+box(cx,y0,b,b,'sqb')+box(x0,y0,S,b,'sqn')
+   +(a>70&&b>34?mid2(x0+a/2,y0+b/2,'AC·CB'):'')+(b>40?mid2(cx+b/2,y0+b/2,'CB²'):'')
+   +T({x:x0,y:y0},'A',-18,-2)+T(pts.C,'C',-5,-10)+T({x:x0+S,y:y0},'B',6,-2)
+   +T({x:x0,y:y0+b},'F',-18,14)+T({x:cx,y:y0+b},'D',-5,20)+T({x:x0+S,y:y0+b},'E',6,14);
+});
+/* II.5 */
+fig('fig-b2-5',{D:{x:270,y:40}},pts=>{
+  const x0=40,y0=40,cx=200,bx=360,s=160,dx=clamp(pts.D.x,cx+14,bx-14); pin(pts.D,dx,y0);
+  const h=bx-dx,cd=dx-cx,ad=u24(dx-x0),db=u24(h),ucd=u24(cd);
+  ro2(5,`AD = ${f1(ad)}   DB = ${f1(db)}   AD·DB = ${f1(ad*db)}   CD² = ${f1(ucd*ucd)}   AD·DB + CD² = ${f1(ad*db+ucd*ucd)}   CB² = ${f1(u24(s)**2)}`);
+  const A={x:x0,y:y0},B={x:bx,y:y0},E={x:cx,y:y0+s},K={x:x0,y:y0+h},M={x:bx,y:y0+h},G={x:dx,y:y0+s};
+  return box(x0,y0,cx-x0,h,'sqy')+box(cx,y0,cd,h,'sqr')+box(dx,y0,h,s,'sqy')+box(cx,y0+h,cd,s-h,'sqb')
+   +box(cx,y0,s,s,'sqn')+L(A,B)+L(A,K,'aux')+L(K,M,'aux')+L(pts.D,G,'aux')+L(B,E,'aux')
+   +(cd>36?mid2(cx+cd/2,y0+h+(s-h)/2,'CD²'):'')
+   +T(A,'A',-6,-10)+T({x:cx,y:y0},'C',-6,-10)+T(pts.D,'D',-6,-10)+T(B,'B',-6,-10)
+   +T(K,'K',-18,6)+T({x:cx,y:y0+h},'L',-16,-4)+T({x:dx,y:y0+h},'H',4,-4)+T(M,'M',6,6)
+   +T(E,'E',-6,20)+T(G,'G',-6,20)+T({x:bx,y:y0+s},'F',-6,20);
+});
+/* II.6 */
+fig('fig-b2-6',{B:{x:170,y:34},D:{x:250,y:34}},pts=>{
+  const x0=30,y0=34,a=clamp((pts.B.x-x0)/2,40,90),bx=x0+2*a; pin(pts.B,bx,y0);
+  const dx=clamp(pts.D.x,bx+20,bx+130); pin(pts.D,dx,y0);
+  const b=dx-bx,cx=x0+a,s=a+b,ua=u24(a),ub=u24(b);
+  ro2(6,`AC = CB = ${f1(ua)}   BD = ${f1(ub)}   AD·DB = ${f1((2*ua+ub)*ub)}   CB² = ${f1(ua*ua)}   AD·DB + CB² = ${f1((2*ua+ub)*ub+ua*ua)}   CD² = ${f1((ua+ub)**2)}`);
+  const A={x:x0,y:y0},Cc={x:cx,y:y0},D=pts.D,E={x:cx,y:y0+s},K={x:x0,y:y0+b},M={x:dx,y:y0+b},G={x:bx,y:y0+s},F={x:dx,y:y0+s};
+  return box(x0,y0,a,b,'sqy')+box(cx,y0,s,b,'sqr')+box(bx,y0+b,b,a,'sqy')+box(cx,y0+b,a,a,'sqb')
+   +box(cx,y0,s,s,'sqn')+L(A,D)+L(A,K,'aux')+L(K,M,'aux')+L(pts.B,G,'aux')+L(D,E,'aux')
+   +(a>40?mid2(cx+a/2,y0+b+a/2,'CB²'):'')
+   +T(A,'A',-6,-10)+T(Cc,'C',-6,-10)+T(pts.B,'B',-6,-10)+T(D,'D',-6,-10)
+   +T(K,'K',-18,6)+T({x:cx,y:y0+b},'L',-16,-4)+T({x:bx,y:y0+b},'H',4,-4)+T(M,'M',6,6)
+   +T(E,'E',-6,20)+T(G,'G',-6,20)+T(F,'F',-6,20);
+});
+/* II.7 */
+fig('fig-b2-7',{C:{x:230,y:34}},pts=>{
+  const x0=80,y0=34,S=240,bx=x0+S,cx=clamp(pts.C.x,x0+24,bx-24); pin(pts.C,cx,y0);
+  const a=cx-x0,b=bx-cx,ua=u24(a),ub=u24(b),uab=u24(S);
+  ro2(7,`AC = ${f1(ua)}   CB = ${f1(ub)}   AB² + CB² = ${f1(uab*uab+ub*ub)}   2·AB·CB + AC² = ${f1(2*uab*ub)} + ${f1(ua*ua)} = ${f1(2*uab*ub+ua*ua)}`);
+  const A={x:x0,y:y0},B={x:bx,y:y0},D={x:x0,y:y0+S},E={x:bx,y:y0+S};
+  return box(x0,y0,S,b,'sqr')+box(cx,y0,b,S,'sqb')+box(x0,y0+b,a,a,'sqy')+box(x0,y0,S,S,'sqn')+L(B,D,'aux')
+   +(a>40?mid2(x0+a/2,y0+b+a/2,'AC²'):'')+(b>40?mid2(cx+b/2,y0+b/2,'CB²'):'')
+   +T(A,'A',-18,-2)+T(pts.C,'C',-5,-10)+T(B,'B',6,-2)+T(D,'D',-18,14)+T({x:cx,y:y0+S},'F',-5,20)+T(E,'E',6,14)
+   +T({x:x0,y:y0+b},'H',-18,6)+T({x:cx,y:y0+b},'G',4,-4)+T({x:bx,y:y0+b},'K',6,6);
+});
+/* II.8 */
+fig('fig-b2-8',{C:{x:170,y:26}},pts=>{
+  const x0=70,y0=26,AB=150,bx=x0+AB,b=clamp(bx-pts.C.x,15,110),cx=bx-b; pin(pts.C,cx,y0);
+  const S=AB+b,x=AB,y=b,X=x0,Y=y0,ux=u24(x),uy=u24(y);
+  ro2(8,`AB = ${f1(ux)}   BC = BD = ${f1(uy)}   4·AB·BC = ${f1(4*ux*uy)}   AC² = ${f1((ux-uy)**2)}   sum = ${f1(4*ux*uy+(ux-uy)**2)}   AD² = ${f1((ux+uy)**2)}`);
+  const r=x-y;
+  return box(X,Y,x,y,'sqy')+box(X+x,Y,y,x,'sqy')+box(X+y,Y+x,x,y,'sqy')+box(X,Y+y,y,x,'sqy')+box(X+y,Y+y,r,r,'sqr')+box(X,Y,S,S,'sqn')
+   +L({x:x0,y:y0},{x:bx+b,y:y0})
+   +(r>40?mid2(X+y+r/2,Y+y+r/2,'AC²'):'')+(y>24?mid2(X+x/2,Y+y/2,'AB·BC'):'')
+   +T({x:x0,y:y0},'A',-6,-10)+T(pts.C,'C',-6,-10)+T({x:bx,y:y0},'B',-6,-10)+T({x:bx+b,y:y0},'D',-6,-10);
+});
+/* II.9 */
+fig('fig-b2-9',{D:{x:260,y:240}},pts=>{
+  const y0=240,A={x:60,y:y0},B={x:340,y:y0},Cc={x:200,y:y0},E={x:200,y:100};
+  const dx=clamp(pts.D.x,214,326); pin(pts.D,dx,y0);
+  const D=pts.D,db=B.x-dx,F={x:dx,y:y0-db},G={x:200,y:y0-db};
+  const ad=u24(dx-A.x),udb=u24(db),ac=u24(140),cd=u24(dx-200),af=dist(A,F)/24;
+  ro2(9,`AD² + DB² = ${f1(ad*ad+udb*udb)}   AF² = ${f1(af*af)}   2·AC² + 2·CD² = ${f1(2*ac*ac+2*cd*cd)}`);
+  return poly([A,E,B])+L(A,B)+L(A,E)+L(E,B)+L(Cc,E,'aux')+L(G,F,'aux')+L(A,D,'r')+L(D,B,'b')+L(D,F,'b')+L(A,F,'y')
+   +rmark(Cc,{x:-1,y:0},{x:0,y:-1})+rmark(D,{x:-1,y:0},{x:0,y:-1})+P(F)+P(G)
+   +T(A,'A',-6,22)+T(Cc,'C',-6,22)+T(D,'D',-6,22)+T(B,'B',-6,22)+T(E,'E',-6,-10)+T(F,'F',8,-6)+T(G,'G',-18,-6);
+});
+/* II.10 */
+fig('fig-b2-10',{D:{x:250,y:130}},pts=>{
+  const y0=130,A={x:30,y:y0},Cc={x:100,y:y0},B={x:170,y:y0},E={x:100,y:60};
+  const dx=clamp(pts.D.x,188,300); pin(pts.D,dx,y0);
+  const D=pts.D,db=dx-B.x,G={x:dx,y:y0+db},F={x:dx,y:60};
+  const ad=u24(dx-A.x),udb=u24(db),ac=u24(70),cd=u24(dx-100),ag=dist(A,G)/24;
+  ro2(10,`AD² + DB² = ${f1(ad*ad+udb*udb)}   AG² = ${f1(ag*ag)}   2·AC² + 2·CD² = ${f1(2*ac*ac+2*cd*cd)}`);
+  return L(A,E)+L(E,G)+L(Cc,E,'aux')+L(E,F,'aux')+L(F,G,'aux')+L(A,D,'r')+L(B,D,'b')+L(D,G,'b')+L(A,G,'y')
+   +rmark(Cc,{x:1,y:0},{x:0,y:-1})+rmark(D,{x:-1,y:0},{x:0,y:1})+P(B)+P(F)+P(G)
+   +T(A,'A',-6,-10)+T(Cc,'C',-14,18)+T(B,'B',2,-10)+T(D,'D',8,-6)+T(E,'E',-6,-10)+T(F,'F',-6,-10)+T(G,'G',8,6);
+});
+/* II.11 */
+fig('fig-b2-11',{B:{x:260,y:115}},pts=>{
+  const x0=110,y0=115,s=clamp(pts.B.x-x0,60,165); pin(pts.B,x0+s,y0);
+  const x=s*(Math.sqrt(5)-1)/2,E={x:x0,y:y0+s/2},A={x:x0,y:y0},B=pts.B,F={x:x0,y:y0-x},G={x:x0+x,y:y0-x},Hh={x:x0+x,y:y0},K={x:x0+x,y:y0+s},Cc={x:x0,y:y0+s},D={x:x0+s,y:y0+s};
+  const ua=u24(s),ux=u24(x),uhb=u24(s-x);
+  ro2(11,`AB = ${f1(ua)}   AH = ${f1(ux)}   HB = ${f1(uhb)}   AB·HB = ${f1(ua*uhb)}   AH² = ${f1(ux*ux)}   AH ÷ AB = ${(x/s).toFixed(3)}`);
+  return C(E,dist(E,B))+box(x0,y0-x,x,x,'sqr')+box(x0+x,y0,s-x,s,'sqr')+box(x0,y0,s,s,'sqn')
+   +L(Cc,F)+L(E,B,'aux')+L(G,K,'aux')+P(E)+P(F)+P(G)+P(Hh)+P(K)
+   +(x>40?mid2(x0+x/2,y0-x/2,'AH²'):'')+(s-x>50?mid2(x0+x+(s-x)/2,y0+s/2,'AB·HB'):'')
+   +T(F,'F',-18,4)+T(G,'G',6,-4)+T(A,'A',-18,4)+T(Hh,'H',4,-6)+T(B,'B',6,-6)+T(E,'E',-18,6)+T(Cc,'C',-18,14)+T(K,'K',-5,20)+T(D,'D',6,14);
+});
+/* II.12 */
+fig('fig-b2-12',{A:{x:200,y:240},B:{x:300,y:80}},pts=>{
+  const y0=240,Cc={x:40,y:y0},ax=clamp(pts.A.x,120,290); pin(pts.A,ax,y0);
+  pin(pts.B,clamp(pts.B.x,ax+16,385),clamp(pts.B.y,30,y0-40));
+  const A=pts.A,B=pts.B,D={x:B.x,y:y0};
+  const bc=dist(B,Cc)/24,ba=dist(B,A)/24,ac=u24(ax-Cc.x),ad=u24(D.x-ax);
+  ro2(12,`BC² = ${f1(bc*bc)}   BA² + AC² = ${f1(ba*ba+ac*ac)}   2·CA·AD = ${f1(2*ac*ad)}   BA² + AC² + 2·CA·AD = ${f1(ba*ba+ac*ac+2*ac*ad)}`);
+  return poly([A,B,Cc])+L(A,D,'aux')+L(B,D,'aux')+rmark(D,{x:-1,y:0},{x:0,y:-1})+L(Cc,A,'y')+L(A,B,'b')+L(B,Cc,'r')+P(D)
+   +T(Cc,'C',-6,22)+T(A,'A',-6,22)+T(D,'D',-6,22)+T(B,'B',8,-8);
+});
+/* II.13 */
+fig('fig-b2-13',{A:{x:180,y:70}},pts=>{
+  const y0=240,B={x:50,y:y0},Cc={x:330,y:y0};
+  pin(pts.A,clamp(pts.A.x,B.x+16,385),clamp(pts.A.y,20,y0-40));
+  const A=pts.A,D={x:A.x,y:y0};
+  const ac=dist(A,Cc)/24,ab=dist(A,B)/24,bc=u24(Cc.x-B.x),bd=u24(D.x-B.x);
+  ro2(13,`AC² = ${f1(ac*ac)}   AB² + BC² = ${f1(ab*ab+bc*bc)}   2·CB·BD = ${f1(2*bc*bd)}   AB² + BC² − 2·CB·BD = ${f1(ab*ab+bc*bc-2*bc*bd)}`);
+  return poly([A,B,Cc])+(D.x>Cc.x?L(Cc,D,'aux'):'')+L(A,D,'aux')+rmark(D,{x:D.x>Cc.x?-1:1,y:0},{x:0,y:-1})+L(B,Cc,'y')+L(A,B,'b')+L(A,Cc,'r')+P(D)
+   +T(B,'B',-6,22)+T(Cc,'C',D.x>Cc.x?-14:4,22)+T(D,'D',-6,22)+T(A,'A',8,-8);
+});
+/* II.14 */
+fig('fig-b2-14',{E:{x:170,y:130},D:{x:170,y:60}},pts=>{
+  const x0=30,y0=130,ex=clamp(pts.E.x,x0+40,x0+180); pin(pts.E,ex,y0);
+  const h=clamp(y0-pts.D.y,30,100); pin(pts.D,ex,y0-h);
+  const be=ex-x0,B={x:x0,y:y0},E=pts.E,D=pts.D,Cc={x:x0,y:y0-h},F={x:ex+h,y:y0},G={x:(x0+ex+h)/2,y:y0},r=(be+h)/2;
+  const eh=Math.sqrt(be*h),Hh={x:ex,y:y0+eh};
+  ro2(14,`BE = ${f1(u24(be))}   ED = EF = ${f1(u24(h))}   BE·ED = ${f1(u24(be)*u24(h))}   EH = ${f1(u24(eh))}   EH² = ${f1(u24(eh)**2)}`);
+  return `<path class="c" d="M${B.x},${y0} A${r},${r} 0 0 0 ${F.x},${y0}"/>`
+   +box(x0,y0-h,be,h,'sqr')+box(ex,y0,eh,eh,'sqr')+L(B,F)+L(E,F,'y')+L(E,D,'y')+L(G,Hh,'aux')+L(E,Hh,'b')+P(F)+P(G)+P(Hh)
+   +(be>60&&h>34?mid2(x0+be/2,y0-h/2,'BE·ED'):'')+(eh>44?mid2(ex+eh/2,y0+eh/2,'EH²'):'')
+   +T(B,'B',-18,6)+T(Cc,'C',-18,4)+T(D,'D',6,-4)+T(E,'E',-16,-6)+T(F,'F',4,-6)+T(G,'G',-5,-8)+T(Hh,'H',-16,14);
 });
 
 (function(){
