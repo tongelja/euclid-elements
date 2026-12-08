@@ -726,9 +726,11 @@ fig('fig-b2-14',{E:{x:170,y:130},D:{x:170,y:60}},pts=>{
   g.addEventListener('change',()=>{const v=g.value;if(!v)return;const el=document.getElementById(v);if(el){el.scrollIntoView();history.replaceState(null,'','#'+v);}g.value='';});
 })();
 if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView();}
-else{/* open on a random postulate, highlighted */
-  const id='post-'+(1+Math.floor(Math.random()*POSTS.length));
-  location.replace('#'+id);document.getElementById(id).scrollIntoView({block:'center'});}
+else{/* open on a random proposition from Book I or II, highlighted, just below the sticky nav */
+  const ids=[...PROPS.map((_,i)=>'prop-'+(i+1)),...B2.map((_,i)=>'b2-prop-'+(i+1))];
+  const id=ids[Math.floor(Math.random()*ids.length)],el=document.getElementById(id);
+  location.replace('#'+id);el.scrollIntoView();
+  const nav=document.querySelector('nav.top');if(nav)scrollBy(0,-nav.offsetHeight-12);}
 </script>
 </body>
 </html>
